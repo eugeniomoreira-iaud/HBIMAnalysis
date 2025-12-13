@@ -1,0 +1,9 @@
+PyQt6>=6.4.0
+pyvista>=0.40.0
+pyvistaqt>=0.10.0
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+plyfile>=1.0.0
+seaborn>=0.12.0
+vtk>=9.2.0
